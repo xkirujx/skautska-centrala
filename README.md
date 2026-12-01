@@ -1,0 +1,1 @@
+# skautska-centrala
